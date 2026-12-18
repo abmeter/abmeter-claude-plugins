@@ -1,0 +1,24 @@
+{
+  "name": "abmeter",
+  "displayName": "ABMeter",
+  "version": "0.11.0",
+  "description": "Design A/B experiments, read their results and manage feature flags in ABMeter from your assistant.",
+  "author": {
+    "name": "ABMeter",
+    "url": "https://abmeter.ai"
+  },
+  "homepage": "https://abmeter.ai",
+  "license": "MIT",
+  "keywords": [
+    "ab-testing",
+    "experiments",
+    "feature-flags",
+    "statistics",
+    "mcp"
+  ],
+  "icon": "./assets/abmeter-mark.svg",
+  "documentationUrl": "https://abmeter.ai/lab/connect-mcp",
+  "supportUrl": "https://abmeter.ai/about#contact",
+  "privacyPolicyUrl": "https://abmeter.ai/privacy",
+  "termsOfServiceUrl": "https://abmeter.ai/terms"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "abmeter",
+  "owner": {
+    "name": "ABMeter",
+    "url": "https://abmeter.ai"
+  },
+  "description": "The ABMeter plugin: A/B experiments and feature flags from your assistant.",
+  "plugins": [
+    {
+      "name": "abmeter",
+      "source": "./plugins/abmeter",
+      "description": "Design A/B experiments, read their results and manage feature flags in ABMeter from your assistant."
+    }
+  ]
+}
